@@ -25,7 +25,7 @@ with source verification to keep hallucination down.
   مختلقة، ونقاط عدم اليقين تُقال للمعلم صراحة.
 - كتابة طبيعية بلا عبارات حشو مثل «يلعب دورًا محوريًا».
 - مثال كامل، مفاهيم خاطئة شائعة حسب المادة، وقوالب جاهزة للتحضير وورقة
-  العمل وبطاقة الخروج.
+  العمل وبطاقة الخروج وسلّم التقدير وجدول المواصفات ورسالة ولي الأمر.
 
 ## What it does
 
@@ -42,17 +42,53 @@ with source verification to keep hallucination down.
   invented references or numbers, uncertainty stated plainly.
 - Natural writing with no filler like "plays a crucial role".
 - A worked example, common misconceptions by subject, and ready templates
-  for plans, worksheets, and exit tickets.
+  for plans, worksheets, exit tickets, rubrics, specification tables, and
+  parent messages.
 
 ## التثبيت / Install
 
-انسخ مجلد `skills/expert-teacher` إلى مجلد مهارات وكيلك.
-Copy the `skills/expert-teacher` folder into your agent's skills directory.
+المهارة مجلد واحد: `skills/expert-teacher`. انسخه إلى مجلد مهارات وكيلك،
+ثم أعد تشغيل الوكيل أو افتح محادثة جديدة.
+
+```bash
+git clone https://github.com/afayed-commits/Expert-Teacher-skill.git
+cp -r Expert-Teacher-skill/skills/expert-teacher <skills-dir>/
+```
+
+أماكن شائعة لمجلد المهارات / Common skills directories:
+
+- Claude Code: `~/.claude/skills/` (أو `.claude/skills/` داخل المشروع)
+- Codex: `~/.codex/skills/`
+- وكلاء يدعمون صيغة Agent Skills عمومًا: `.agents/skills/` داخل المشروع
+
+للتحديث: اسحب أحدث نسخة من الريبو (`git pull` داخل مجلد الاستنساخ) ثم
+أعد نسخ المجلد فوق القديم. على ويندوز انسخ المجلد يدويًا من مستكشف
+الملفات إلى نفس الأماكن.
+
+The skill is one folder: `skills/expert-teacher`. Copy it into your
+agent's skills directory (common locations above), then restart the agent
+or start a new conversation. To update, pull the latest repo and copy the
+folder over the old one.
 
 ## أمثلة / Examples
 
 «حلّل محتوى درس العناصر الانتقالية لثالث متوسط واكتب أهدافه في أربع حصص»
 "Plan a 45-minute grade 8 lesson on density with objectives and a 5-question exit ticket."
+
+## ملاحظات / Notes
+
+- هذه مهارة محتوى تربوي: تحليل وأهداف وأسئلة وصياغة. تنسيق الملفات
+  (Word / PDF / Excel / عروض) شغل مهارات التنسيق عند وكيلك، وتعمل معها.
+- لا تضع بيانات طلاب حقيقية (أسماء، درجات، صور) في الأمثلة أو البلاغات.
+- وجدت خطأ تربويًا أو علميًا؟ افتح issue في الريبو واذكر الدرس والمصدر.
+
+- This is a teaching-content skill: analysis, objectives, questions, and
+  wording. File formatting (Word / PDF / Excel / slides) belongs to your
+  agent's formatting skills and works alongside it.
+- Keep real student data (names, grades, photos) out of examples and
+  reports.
+- Found a teaching or science error? Open an issue naming the lesson and
+  your source.
 
 ## الرخصة / License
 
