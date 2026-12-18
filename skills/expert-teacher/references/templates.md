@@ -50,3 +50,51 @@
 2. (objective __)
 ما أصعب نقطة في درس اليوم؟ / What was hardest today?
 ```
+
+## Rubric — سلّم تقدير
+
+One row per criterion, tied to an objective number. Levels describe what
+the work shows, not how the teacher feels about it. Keep 3-4 levels; more
+levels than a teacher can tell apart while marking help nobody.
+
+| المعيار / Criterion (objective) | متميز / Exemplary | متقن / Proficient | نامٍ / Developing | بداية / Beginning |
+|---|---|---|---|---|
+|  |  |  |  |  |
+|  |  |  |  |  |
+
+State the mark or weight per criterion, and show students the rubric
+before the task, not after it.
+
+## Specification table — جدول مواصفات الاختبار
+
+Build this before writing questions. Rows are lesson topics, columns are
+cognitive levels; each cell is a question count. Row totals follow the
+periods each topic took, column totals follow the objectives' spread, and
+the grand total is the test length. Marks per question go in the last
+column so the total mark is visible before any question exists.
+
+| الموضوع / Topic | تذكر / Remember | فهم / Understand | تطبيق / Apply | تحليل / Analyze | المجموع / Total | الدرجة / Marks |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+| المجموع / Total |  |  |  |  |  |  |
+
+Check: every objective number appears in at least one cell, and no topic
+is tested beyond what was taught.
+
+## Parent message — رسالة ولي أمر
+
+Specific observation, evidence, one next step. No inflated praise, no
+blame without evidence, and no other student's name or result.
+
+```
+السلام عليكم،
+لاحظت أن (الطالب/ة) ______ في درس ______: (ملاحظة محددة).
+الدليل: (نتيجة أو عمل فعلي، مثل: حل 4 من 5 مسائل كثافة وأخطأ في الوحدات).
+الخطوة التالية: (شيء واحد واضح، ومن يقوم به ومتى).
+شكرًا لمتابعتكم.
+```
+
+English form: greeting, one specific observation, the evidence for it,
+one next step with an owner and a date, thanks. Keep it under 120 words;
+a parent message is not a report.
