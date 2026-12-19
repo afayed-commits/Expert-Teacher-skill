@@ -28,28 +28,50 @@
 
 ## Worksheet — نموذج ورقة عمل
 
+Student copy only: no answers, solutions, or hints that reveal them. Keep the
+teacher key in a separate section, and in a separate file on export.
+
 ```
 الاسم / Name: ____________   الصف / Grade: ______   التاريخ / Date: ______
 
 التعليمات / Instructions: (one line a student can follow alone)
 
-مثال محلول / Worked example:
+مثال محلول / Worked example: (only when it does not reveal an assessed answer)
 
-1. (objective __)
-2. (objective __)
-3. (objective __)
+1. (objective __, mark __)
+   Answer space: ________________________________________
+2. (objective __, mark __)
+   Answer space: ________________________________________
+3. (objective __, mark __)
+   Answer space: ________________________________________
 
 سؤال التحدي / Challenge question (optional):
 ```
 
 ## Exit ticket — بطاقة خروج
 
+Student copy only, printable on its own:
+
 ```
-الاسم / Name: ____________
-1. (objective __)
-2. (objective __)
+الاسم / Name: ____________   الصف / Grade: ______   التاريخ / Date: ______
+
+1. (objective __, mark __)
+   Answer space: ________________________________________
+2. (objective __, mark __)
+   Answer space: ________________________________________
 ما أصعب نقطة في درس اليوم؟ / What was hardest today?
 ```
+
+## Teacher key — مفتاح المعلم
+
+Separate section from every student paper; separate file when exported.
+
+| السؤال / Question | الهدف / Objective | الإجابة والتعليل / Answer and reasoning | الوحدة / Unit | الدرجة / Mark |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+
+مجموع الدرجات / Total mark: ____
 
 ## Rubric — سلّم تقدير
 

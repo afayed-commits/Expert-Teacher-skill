@@ -11,7 +11,13 @@ Before delivering any homework, quiz, or exam:
 - [ ] Reading load fits the grade; the question tests the subject, not
       decoding speed.
 - [ ] Marks per question stated; total adds up; time estimate realistic.
-- [ ] Answer key on a separate page or file, never inside the student paper.
-- [ ] Numbers, units, and diagrams checked against the lesson source.
+- [ ] Student paper checked alone: printable by itself, with answer space and
+      no answers, solutions, or hints that reveal them.
+- [ ] Answer key in a separate teacher section, and in a separate file when
+      exported; never inside the student paper.
+- [ ] Every key entry gives question number, objective number, answer and
+      reasoning, unit where needed, and mark; the total mark is stated.
+- [ ] Numbers, units, and diagrams checked against the lesson source, or
+      labelled «مثال توضيحي / Illustrative example» when prepared by the skill.
 - [ ] No fabricated data presented as real student results; simulated data
       is labelled as sample/experimental in the document.
