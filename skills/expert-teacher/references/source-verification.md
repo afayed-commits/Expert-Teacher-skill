@@ -27,3 +27,33 @@ Verify before writing, in this order:
 8. **Student data is not yours to invent.** Never present simulated or
    estimated student results as real. Label sample data as sample data in
    the document itself.
+
+## Source status for every analysis row
+
+Record «المصدر وحالة التحقق / Source and verification status» for every
+content-analysis row, using one of these labels:
+
+- **من المصدر المقدّم / From the provided source:** cite the file plus the
+  page or section actually read. A section title without a visible page
+  number is cited as a section only. If the page is unreadable, say
+  «الصفحة غير مقروءة / page unreadable» and do not reconstruct its contents.
+- **استنتاج / Inference:** name the provided passage, heading, or observation
+  that supports the inference.
+- **مرجع خارجي متحقق / Verified external reference:** give the exact checked
+  location or link. A remembered reference that was not checked is not
+  verified.
+- **مثال توضيحي / Illustrative example:** mark numbers, scenarios, and
+  wording prepared by the skill. Do not attribute them to a textbook,
+  curriculum, or provided source.
+- **غير متحقق / Unverified:** give the reason, such as no source provided,
+  an unreadable source, or information that could not be checked.
+
+If no source exists, write «لا يوجد مصدر مقدّم / no source provided» rather
+than implying a curriculum basis. Never invent a page, link, quotation, or
+curriculum attribution to complete the column.
+
+When scientific information conflicts and the conflict is unresolved, record
+both claims with their statuses in the teacher notes, state what evidence
+would settle the conflict, and keep the disputed claim out of student-facing
+material as a stated fact. The same rule applies to any unverified scientific
+claim.

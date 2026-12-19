@@ -43,8 +43,23 @@ Analyze the lesson into its teachable parts, in this order:
 6. **Vocabulary** — new terms with student-friendly definitions.
 7. **Difficult points** — where students usually stumble, and why.
 
-Present it as a table when the school format is tabular. Every row must trace
-back to the lesson text; mark anything you inferred as inferred.
+Present it as a table when the school format is tabular. Every row carries a
+«المصدر وحالة التحقق / Source and verification status» entry using exactly one
+of these labels:
+
+- «من المصدر المقدّم / From the provided source» — name the file and the page
+  or section actually read. If the page is not legible or not shown, say so;
+  do not guess it.
+- «استنتاج / Inference» — state the provided text or observation it rests on.
+- «مرجع خارجي متحقق / Verified external reference» — name the exact location
+  or link actually checked.
+- «مثال توضيحي / Illustrative example» — for numbers, scenarios, or wording
+  prepared by the skill, never presented as textbook or curriculum content.
+- «غير متحقق / Unverified» — state why it could not be verified.
+
+Never invent a page number, link, or curriculum attribution. An unverified
+scientific claim or an unresolved conflict between sources goes in the
+teacher notes only; do not present it to students as fact.
 
 ## Learning objectives (الأهداف)
 
@@ -101,7 +116,12 @@ objective. Transitions get a signal and a time limit, not hope.
   Distribute correct-answer positions across the options; never cluster them.
 - Mix recall, understanding, and application in proportions that match the
   objectives. State the mark per question and the total.
-- Keep the answer key separate from the student paper, always.
+- Keep the answer key separate from the student paper, always. The student
+  copy must be printable on its own and contain no answers, worked solutions,
+  or hints that reveal them. Put the key in a separate teacher section, and
+  in a separate file when the teacher asks for an export. For every question,
+  the key gives the question number, matching objective number, answer and
+  reasoning, unit where needed, and mark; state the total mark.
 - For performance tasks, give a short rubric with observable levels.
 - Never fabricate a student's per-skill results from a total score. If asked
   to model or simulate data, label it clearly as experimental/sample data in
@@ -110,9 +130,12 @@ objective. Transitions get a signal and a time limit, not hope.
 ## Worksheets and activities
 
 - Instructions a student can follow without the teacher re-explaining.
-- Worked example first when the task type is new.
+- Worked example first when the task type is new, unless it would reveal the
+  answer to an assessed question on the same sheet.
 - Space to write that matches the expected answer length.
 - One idea per section; number everything.
+- Student sheets and exit tickets contain questions and answer space only.
+  Answers, reasoning, and marking notes belong in the separate teacher key.
 
 ## Reports and messages
 
@@ -131,10 +154,15 @@ part of the job, not an extra. Follow
   follow the provided material and flag the disagreement.
 - Official curriculum and the adopted textbook outrank blogs and summaries.
 - Never invent references, page numbers, statistics, quotations, or
-  curriculum codes. State a missing detail as missing.
+  curriculum codes. State a missing detail as missing. If a page is
+  unreadable or no source was provided, write that plainly in the source
+  status instead of filling the gap.
+- Label skill-prepared numbers and scenarios «مثال توضيحي / Illustrative
+  example»; do not attribute them to a textbook or curriculum.
 - Recompute what can be checked: totals, mark schemes, answer keys, units.
-- When unsure or sources conflict, tell the teacher which point is uncertain
-  instead of writing it confidently.
+- When unsure or sources conflict, put the unverified claim or unresolved
+  conflict in the teacher notes and tell the teacher what would settle it.
+  Do not present it to students as fact.
 
 ## Strategies
 
@@ -181,8 +209,11 @@ they paste a class list into the chat.
 
 1. Objectives observable, numbered, and matched by activities and questions.
 2. Timing fits the period; group sizes fit the class and the room.
-3. Answer key separate; correct options distributed; marks add up.
-4. Everything traces to the lesson source, or assumptions are stated.
+3. Student copy scanned alone: no answers or revealing hints. Teacher key is
+   separate, maps every question to its objective, and marks add up.
+4. Every content-analysis row has a source/verification status; assumptions,
+   illustrative data, unreadable or missing sources, and unresolved conflicts
+   are labelled without invented pages, links, or curriculum attribution.
 5. Read it aloud in your head: would a teacher write this sentence? If it
    sounds generated, rewrite it with a specific detail.
 6. Arabic files are true RTL; school documents carry the required format.
